@@ -21,6 +21,6 @@ The variables used in this activity are:
 
 ## How to Run the Code 
 - Open the project in Posit Cloud (RStudio)
-- Open 'Formative Assessment 6.Rmd'
+- Open 'Formative Assessment 6.pdf'
 - Install 'dplyr', 'ggplot', and 'tidyr' packages.
 - Click **Knit** to build the HTML report.
